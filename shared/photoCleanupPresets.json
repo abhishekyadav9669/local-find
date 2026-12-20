@@ -1,0 +1,10 @@
+[
+  {"id":"white","name":"Pure White","description":"Marketplace white","background":"#ffffff","shadow":"none"},
+  {"id":"studio","name":"Soft Grey","description":"Neutral catalogue","background":"#f0f2f3","shadow":"soft"},
+  {"id":"linen","name":"Warm Linen","description":"Soft ivory tone","background":"#f4e9d8","shadow":"soft"},
+  {"id":"mist","name":"Blue Mist","description":"Cool studio tone","background":"#e1ecf3","shadow":"soft"},
+  {"id":"slate","name":"Deep Slate","description":"Dark premium finish","background":"#263847","shadow":"soft"},
+  {"id":"gradient","name":"Studio Gradient","description":"Soft layered backdrop","background":"#f7f9fc","gradientEnd":"#b4c4d4","shadow":"soft"},
+  {"id":"transparent","name":"Transparent","description":"Clear PNG cutout","shadow":"none"},
+  {"id":"custom","name":"Custom Colour","description":"Pick your own shade","background":"#c8d8c9","shadow":"soft"}
+]

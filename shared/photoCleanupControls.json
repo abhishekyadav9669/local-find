@@ -1,0 +1,17 @@
+{
+  "framing": [
+    {"id":"roomy","name":"Roomy","size":780},
+    {"id":"balanced","name":"Balanced","size":920},
+    {"id":"close","name":"Close","size":1040}
+  ],
+  "edges": [
+    {"id":"clean","name":"Crisp edges"},
+    {"id":"soft","name":"Soft detail"}
+  ],
+  "shadows": [
+    {"id":"auto","name":"Preset default"},
+    {"id":"none","name":"None"},
+    {"id":"soft","name":"Soft"},
+    {"id":"defined","name":"Defined"}
+  ]
+}

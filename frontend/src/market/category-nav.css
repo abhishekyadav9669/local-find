@@ -1,0 +1,29 @@
+.mk-category-nav{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;margin:18px 0 22px;padding:0 18px;border:1px solid #ffffff22;border-radius:10px;background:linear-gradient(112deg,#0b1b24 0%,#142832 57%,#223845 100%);box-shadow:0 5px 15px #11212d09,inset 0 1px 0 #ffffff0d;overflow:hidden}
+.mk-category-nav:before{content:'';position:absolute;z-index:-1;right:-65px;top:-150px;width:300px;height:300px;border:1px solid #ffffff05;box-shadow:0 0 0 30px #ffffff02,0 0 0 60px #ffffff02;border-radius:50%;pointer-events:none}
+.mk-category-nav.has-overflow{grid-template-columns:30px minmax(0,1fr) 30px;padding-inline:9px}
+.cn-rail{position:relative;min-width:0;display:flex;gap:6px;align-items:stretch;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#d3e0e340 transparent;scroll-padding-inline:10px;padding:10px 5px 7px;-webkit-overflow-scrolling:touch}
+.cn-rail::-webkit-scrollbar{height:3px}.cn-rail::-webkit-scrollbar-track{background:transparent}.cn-rail::-webkit-scrollbar-thumb{background:#d3e0e340;border-radius:5px}.cn-rail:hover::-webkit-scrollbar-thumb{background:#d3e0e370}
+.mk-root .cn-item{position:relative;flex:0 0 106px;display:flex;align-items:center;justify-content:flex-start;flex-direction:column;gap:7px;padding:6px 5px 13px;color:#dce5e8;border:0;border-radius:5px;outline-offset:-3px;background:transparent;transition:background .18s,color .18s;text-align:center;min-height:96px}
+.cn-icon{width:48px;height:46px;border:1px solid transparent;border-radius:10px;display:grid;place-items:center;color:#e4edef;transition:background .18s,border-color .18s,color .18s,transform .18s}
+.cn-icon svg{display:block}.cn-icon .cn-fill{fill:#d5e4e80b;stroke:none}.cn-icon .cn-detail{stroke:#9fbcc6}.cn-label{display:block;font-size:12px;font-weight:450;line-height:18px;letter-spacing:.05px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.mk-root .cn-item:hover{background:#ffffff06;color:#fff}.cn-item:hover .cn-icon{background:#ffffff0a;border-color:#ffffff16;transform:translateY(-2px)}.cn-item:focus-visible{outline:2px solid #d5e7ee!important;outline-offset:-2px!important}
+.cn-indicator{position:absolute;bottom:0;left:24px;right:24px;height:3px;border-radius:4px 4px 0 0;background:transparent;transition:background .18s}
+.mk-root .cn-item.is-selected{color:white}.cn-item.is-selected .cn-icon{background:#edf4f5;color:#172f3e;border-color:#fff;box-shadow:0 2px 7px #020e1820}.cn-item.is-selected .cn-fill{fill:#263f5210}.cn-item.is-selected .cn-detail{stroke:#547180}.cn-item.is-selected .cn-label{font-weight:650}.cn-item.is-selected .cn-indicator{background:#e6f0f3}
+.mk-root .cn-scroll{display:none;align-items:center;justify-content:center;background:#ffffff0a;border:1px solid #ffffff14;color:#e4eef2;border-radius:50%;width:27px;height:27px;padding:0;z-index:2;transition:background .18s,opacity .18s}.mk-root .has-overflow .cn-scroll{display:flex}.mk-root .cn-scroll:hover:not(:disabled){background:#ffffff1d}.mk-root .cn-scroll:disabled{opacity:.22;cursor:default}.cn-scroll:focus-visible{outline:2px solid white!important;outline-offset:2px!important}
+@media(min-width:1400px){.mk-root .cn-item{flex-basis:112px}.cn-rail{gap:9px}}
+@media(max-width:800px){.mk-category-nav{margin:14px 0 18px;padding-inline:10px;border-radius:8px}.mk-category-nav.has-overflow{grid-template-columns:26px minmax(0,1fr) 26px;padding-inline:6px}.cn-rail{gap:4px;padding:8px 3px 5px}.mk-root .cn-item{flex-basis:92px;min-height:91px;gap:6px;padding-bottom:11px}.cn-icon{width:43px;height:43px}.cn-icon svg{width:33px;height:33px}.cn-label{font-size:11px}.mk-root .cn-scroll{width:24px;height:24px}.cn-indicator{left:21px;right:21px}}
+@media(max-width:540px){.mk-category-nav{margin:12px 0 18px;border-radius:7px}.mk-category-nav.has-overflow{grid-template-columns:22px minmax(0,1fr) 22px;padding-inline:4px}.cn-rail{gap:2px;padding:7px 2px 5px}.mk-root .cn-item{flex-basis:83px;min-height:86px;gap:5px;padding:5px 3px 10px}.cn-icon{width:41px;height:40px;border-radius:9px}.cn-icon svg{width:31px;height:31px}.cn-label{font-size:10.5px;line-height:17px}.mk-root .cn-scroll{width:21px;height:24px;border-color:transparent;background:transparent}.cn-indicator{left:17px;right:17px;height:2px}}
+@media(prefers-reduced-motion:reduce){.mk-category-nav *{transition:none!important;scroll-behavior:auto!important}}
+
+/* Wider category rail; retain touch and arrow scrolling without a visible scrollbar. */
+.mk-category-nav{width:calc(100vw - 40px);max-width:none;margin-left:calc((100% - (100vw - 40px))/2);margin-top:14px;margin-bottom:22px}.cn-rail{scrollbar-width:none;-ms-overflow-style:none;justify-content:space-between;padding-bottom:6px}.cn-rail::-webkit-scrollbar{display:none;width:0;height:0}
+@media(max-width:650px){.mk-category-nav{width:calc(100vw - 32px);margin-left:calc((100% - (100vw - 32px))/2);margin-top:12px}.cn-rail{padding-bottom:5px}}
+
+/* Compact icons and labels while keeping the full-width scrolling rail. */
+.mk-category-nav{margin-top:12px;margin-bottom:16px;border-radius:8px}
+.cn-rail{padding-top:5px;padding-bottom:4px;gap:5px}
+.mk-root .cn-item{min-height:63px;gap:4px;padding:3px 4px 6px;flex-basis:100px}
+.cn-icon{width:36px;height:34px;border-radius:8px}.cn-icon svg{width:32px;height:32px}
+.cn-label{font-size:11px;line-height:16px}.cn-indicator{height:2px}
+@media(min-width:1400px){.mk-root .cn-item{flex-basis:106px}}
+@media(max-width:650px){.mk-category-nav{margin-top:10px;margin-bottom:13px}.cn-rail{padding-top:4px;padding-bottom:3px}.mk-root .cn-item{min-height:56px;flex-basis:78px;gap:3px;padding:2px 3px 5px}.cn-icon{height:30px;width:32px}.cn-icon svg{width:28px;height:28px}.cn-label{font-size:10px;line-height:15px}}

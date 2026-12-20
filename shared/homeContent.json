@@ -1,0 +1,178 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "type": "campaign",
+      "groupId": "welcome",
+      "enabled": true
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "title": "Find it in your neighbourhood",
+      "enabled": true
+    },
+    {
+      "id": "edits",
+      "type": "campaign",
+      "groupId": "local-edits",
+      "enabled": true
+    },
+    {
+      "id": "shops",
+      "type": "shops",
+      "title": "Meet your local shops",
+      "enabled": true
+    },
+    {
+      "id": "collections",
+      "type": "collections",
+      "title": "A little inspiration for every day",
+      "enabled": true
+    },
+    {
+      "id": "small-posters",
+      "type": "campaign",
+      "groupId": "everyday",
+      "enabled": true
+    },
+    {
+      "id": "offers",
+      "type": "offers",
+      "title": "Offers from local shelves",
+      "enabled": true
+    },
+    {
+      "id": "merchant",
+      "type": "merchant",
+      "title": "Your shop. Your very own website.",
+      "enabled": true
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "welcome",
+      "layout": "wide",
+      "title": "Discover local",
+      "enabled": true,
+      "city": "",
+      "startAt": "",
+      "endAt": "",
+      "items": [
+        {
+          "id": "welcome-1",
+          "eyebrow": "YOUR NEIGHBOURHOOD, ONLINE",
+          "title": "Great finds.\nRight around you.",
+          "subtitle": "Discover everyday essentials, compare local prices and shop close to home.",
+          "button": "Explore the market",
+          "image": "/campaigns/premium-v1/welcome-1.webp",
+          "mobileImage": "",
+          "tone": "sage",
+          "targetType": "search",
+          "targetId": "",
+          "imageOnly": false
+        },
+        {
+          "id": "welcome-2",
+          "eyebrow": "MAKE YOURSELF AT HOME",
+          "title": "Make room for\nsomething local.",
+          "subtitle": "Thoughtful pieces, cosy corners and independent shops worth discovering.",
+          "button": "Explore home & living",
+          "image": "/campaigns/premium-v1/welcome-2.webp",
+          "mobileImage": "",
+          "tone": "sand",
+          "targetType": "category",
+          "targetId": "Furniture",
+          "imageOnly": false
+        }
+      ]
+    },
+    {
+      "id": "local-edits",
+      "layout": "split",
+      "title": "The local edit",
+      "enabled": true,
+      "city": "",
+      "startAt": "",
+      "endAt": "",
+      "items": [
+        {
+          "id": "edit-tech",
+          "eyebrow": "ELECTRONICS & ACCESSORIES",
+          "title": "Everyday tech.\nBetter connected.",
+          "subtitle": "Find the right upgrade at a shop near you.",
+          "button": "Discover electronics",
+          "image": "/campaigns/premium-v1/edit-tech.webp",
+          "mobileImage": "",
+          "tone": "blue",
+          "targetType": "category",
+          "targetId": "Electronics",
+          "imageOnly": false
+        },
+        {
+          "id": "edit-style",
+          "eyebrow": "THE EVERYDAY STYLE EDIT",
+          "title": "Good style.\nClose to home.",
+          "subtitle": "Discover fresh styles from neighbourhood stores.",
+          "button": "Explore fashion",
+          "image": "/campaigns/premium-v1/edit-style.webp",
+          "mobileImage": "",
+          "tone": "sand",
+          "targetType": "category",
+          "targetId": "Fashion",
+          "imageOnly": false
+        }
+      ]
+    },
+    {
+      "id": "everyday",
+      "layout": "triple",
+      "title": "More to discover nearby",
+      "enabled": true,
+      "city": "",
+      "startAt": "",
+      "endAt": "",
+      "items": [
+        {
+          "id": "bake",
+          "eyebrow": "FRESH FROM THE OVEN",
+          "title": "Freshly baked.\nLocally loved.",
+          "subtitle": "Discover your neighbourhood bakery.",
+          "button": "Explore bakeries",
+          "image": "/campaigns/premium-v1/bake.webp",
+          "mobileImage": "",
+          "tone": "sand",
+          "targetType": "category",
+          "targetId": "Bakery",
+          "imageOnly": false
+        },
+        {
+          "id": "read",
+          "eyebrow": "FOR THE LOVE OF READING",
+          "title": "Your next\nchapter awaits.",
+          "subtitle": "Good books. Independent bookshops.",
+          "button": "Explore bookshops",
+          "image": "/campaigns/premium-v1/read.webp",
+          "mobileImage": "",
+          "tone": "sage",
+          "targetType": "category",
+          "targetId": "Books",
+          "imageOnly": false
+        },
+        {
+          "id": "fix",
+          "eyebrow": "FOR YOUR NEXT PROJECT",
+          "title": "Small fixes.\nBig possibilities.",
+          "subtitle": "Find the tools to make it happen.",
+          "button": "Explore hardware",
+          "image": "/campaigns/premium-v1/fix.webp",
+          "mobileImage": "",
+          "tone": "blue",
+          "targetType": "category",
+          "targetId": "Hardware",
+          "imageOnly": false
+        }
+      ]
+    }
+  ]
+}

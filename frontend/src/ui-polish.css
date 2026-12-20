@@ -1,0 +1,329 @@
+/* Shared interface rules. Storefront headings retain each shop's selected font. */
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-auth,.lf-profile,.lf-create-shop,.sa-page,.dw-modal){
+  font-family:var(--lf-font);
+  font-size:14px;
+  line-height:1.6;
+  letter-spacing:normal;
+  font-optical-sizing:auto;
+}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.sa-page,.dw-modal) :is(h1,h2,h3,h4){
+  font-family:var(--lf-font);
+  font-weight:650;
+  letter-spacing:-.025em;
+  line-height:1.25;
+  text-shadow:none;
+}
+#root .sf-root :is(h1,h2,h3,h4){font-family:var(--sf-font,var(--lf-font));letter-spacing:-.025em;line-height:1.2;text-shadow:none}
+#root .sf-root{font-family:var(--lf-font);line-height:1.65}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-auth,.lf-profile,.lf-create-shop,.sf-root) :is(input,textarea,select,button){font-family:inherit;font-optical-sizing:auto}
+#root :is(.sd-page-heading,.ad-heading,.we-heading) h1{font-size:clamp(26px,2.4vw,34px);font-weight:650;letter-spacing:-.035em}
+#root .ad-heading h1{letter-spacing:-.035em!important}
+#root :is(.sd-page-heading,.ad-heading,.we-heading)>div>p,#root .ad-heading>div>p{font-size:14px;line-height:1.65;max-width:68ch}
+#root :is(.sd-panel,.ad-panel,.we-controls) h2{font-size:20px}
+#root :is(.sd-kicker,.ad-eyebrow,.we-kicker,.customer-kicker,.mk-eyebrow,.di-kicker){font-size:12px;font-weight:600;letter-spacing:normal;line-height:1.5}
+#root :is(.sd-metric,.ad-metric)>span{font-size:12px;font-weight:550;letter-spacing:normal;text-transform:none}
+#root :is(.sd-metric,.ad-metric)>strong{font-size:30px;font-weight:650;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+#root :is(.sd-metric,.ad-metric)>small{display:block;font-size:12px;line-height:1.5;color:var(--lf-muted)}
+#root :is(.sd-panel,.sd-page-heading,.ad-heading,.ad-panel) p{line-height:1.65}
+#root :is(.sd-sidebar,.ad-sidebar) nav>button{font-size:14px;font-weight:500;border-radius:8px;line-height:1.5}
+#root :is(.sd-shop-label p,.sd-delivery p,.ad-sidebar-bottom p){font-size:12px;line-height:1.6}
+#root :is(.sd-topbar,.ad-topbar){font-size:12px;letter-spacing:.015em;border-bottom-color:var(--lf-border)}
+#root .sd-topbar>span{font-weight:500;letter-spacing:.035em}
+
+/* Quiet outlines distinguish cards from the page without a heavy shadow. */
+#root :is(.sd-panel,.sd-metric,.sd-form-shell,.sd-stock-form,.sd-finance,.ad-panel,.ad-metric,.ad-form-shell,.ad-category-card,.ad-theme-item,.customer-card,.di-breakdown,.we-controls,.we-theme-card,.hb-campaign,.hb-poster-editor){
+  border:1px solid var(--lf-border);
+  border-radius:var(--lf-radius);
+  box-shadow:0 2px 8px #11212d04;
+}
+#root :is(.sd-brand-panel,.ad-studio-banner,.di-card){border-radius:var(--lf-radius)}
+#root :is(.sd-form-intro,.ad-form-shell>aside){border-right:1px solid #ffffff14}
+#root :is(.sd-brand-panel,.ad-studio-banner) h2{font-size:clamp(24px,2.5vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.2}
+#root :is(.sd-form-intro,.ad-form-shell>aside) h2{font-size:26px;font-weight:600;line-height:1.3}
+#root :is(.sd-form-intro,.ad-form-shell>aside,.sd-brand-panel,.ad-studio-banner) p{font-size:14px;line-height:1.75}
+#root :is(.sd-form-section,.ad-form-title){border-color:var(--lf-border-soft)}
+#root :is(.sd-form-section,.ad-form-title)>span{font-size:11px;font-weight:550;letter-spacing:.06em}
+#root :is(.sd-form-section,.ad-form-title) h3{font-size:19px;font-weight:600}
+#root :is(.sd-form-section,.ad-form-title) p{font-size:13px;line-height:1.65}
+
+/* Control scale and finishes from the marketplace header and product cards. */
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  label:not(:where(.lf-auth *, .ps-sr-only)) {
+  font-size:var(--lf-label-size);
+  font-weight:550;
+  letter-spacing:normal;
+  line-height:1.5;
+}
+#root :is(.lf-auth) :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=color]):not([type=range]),textarea,select) {
+  font-family:var(--lf-font)!important;
+  font-size:14px!important;
+  font-weight:400;
+  letter-spacing:normal;
+  line-height:1.5;
+  border:1px solid var(--lf-border)!important;
+  border-radius:var(--lf-control-radius)!important;
+  background-color:#fff!important;
+  color:var(--lf-ink);
+  box-shadow:none;
+  box-sizing:border-box;
+  transition:border-color .15s,box-shadow .15s;
+}
+#root :is(.lf-auth) :is(input,textarea,select):focus-visible {
+  outline:0;
+  border-color:var(--lf-focus)!important;
+  box-shadow:0 0 0 3px #365f7a18;
+}
+#root :is(.lf-auth) :is(input,textarea,select):is(:disabled,[readonly]){background-color:#f1f4f6!important;color:#657582}
+#root :is(.lf-auth) :is(input,textarea,select)[aria-invalid=true]{border-color:#b54855!important}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input:not(:where([type=checkbox],[type=radio],[type=file],[type=color],[type=range],[type=hidden],[type=button],[type=submit],[type=reset])),textarea,select):not(:where(.lf-auth *, .mh-search input, .sf-header-search input)) {
+  font-family:var(--lf-font)!important;
+  font-size:var(--lf-field-size)!important;
+  font-weight:400;
+  letter-spacing:normal;
+  line-height:1.5;
+  border:1px solid var(--lf-border)!important;
+  border-radius:var(--lf-control-radius)!important;
+  background-color:#fff!important;
+  color:var(--lf-ink);
+  box-shadow:none;
+  box-sizing:border-box;
+  max-width:100%;
+  min-width:0;
+  min-height:42px;
+  transition:border-color .15s,box-shadow .15s;
+}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input:not(:where([type=hidden],[type=checkbox],[type=radio],[type=file],[type=color],[type=range])),textarea,select):not(:where(.lf-auth *, .mh-search input, .sf-header-search input)):focus-visible {
+  outline:0;
+  border-color:var(--lf-focus)!important;
+  box-shadow:0 0 0 3px #365f7a24;
+}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input:not(:where([type=checkbox],[type=radio],[type=file],[type=color],[type=range])),textarea,select):not(:where(.lf-auth *, .mh-search input, .sf-header-search input)):is(:disabled,[readonly]) {
+  background-color:#f1f4f6!important;
+  color:#586b79;
+}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input,textarea,select)[aria-invalid=true]:not(.lf-auth *){border-color:#b54855!important}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input[type=checkbox],input[type=radio],input[type=range]):not(.lf-auth *){accent-color:var(--lf-action)}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  :is(input[type=checkbox],input[type=radio],input[type=file],input[type=color],input[type=range]):not(.lf-auth *):focus-visible {
+  outline:2px solid var(--lf-focus);
+  outline-offset:3px;
+}
+#root :is(.sd-form-hint,.ad-form small,.we-hint,.co-address>small,.co-bill small,.pg-hint){font-size:13px;line-height:1.6;color:var(--lf-muted)}
+#root :is(.sd-primary,.sd-secondary,.ad-primary,.ad-secondary,.ad-light,.we-primary,.we-secondary,.customer-button,.customer-secondary,.mk-primary,.mk-light-button,.sa-primary,.sa-button,.lf-map-button,.lf-map-secondary,.lf-create-shop .submit-btn,.lf-create-shop .cancel-btn,.lf-profile-action,.co-actions>button,.co-alerts-button,.ps-prompt-ideas>button) {
+  font-size:13px!important;
+  font-weight:600;
+  letter-spacing:normal;
+  line-height:1.4;
+  border-radius:var(--lf-control-radius)!important;
+  border-width:1px;
+  min-height:40px;
+  text-shadow:none;
+  box-shadow:none;
+}
+#root :is(.mh-search-submit,.sd-primary,.ad-primary,.we-primary,.customer-button,.mk-primary,.sa-primary,.lf-map-button,.lf-create-shop .submit-btn,.lf-profile-primary,.co-alerts-primary) {
+  background:linear-gradient(135deg,var(--lf-action),var(--lf-action-deep))!important;
+  border:1px solid var(--lf-action-border)!important;
+  color:#fff!important;
+}
+#root :is(.sd-secondary,.ad-secondary,.ad-light,.we-secondary,.customer-secondary,.mk-light-button,.sa-button,.lf-map-secondary,.lf-create-shop .cancel-btn,.lf-profile-secondary,.co-actions>button,.co-alerts-control,.ps-prompt-ideas>button) {
+  background:var(--lf-action-soft)!important;
+  border:1px solid var(--lf-border-strong)!important;
+  color:var(--lf-ink)!important;
+}
+#root :is(.mh-search-submit,.sd-primary,.ad-primary,.we-primary,.customer-button,.mk-primary,.sa-primary,.lf-map-button,.lf-create-shop .submit-btn,.lf-profile-primary,.co-alerts-primary):hover:not(:disabled) {
+  background:var(--lf-action)!important;
+}
+#root :is(.sd-secondary,.ad-secondary,.ad-light,.we-secondary,.customer-secondary,.mk-light-button,.sa-button,.lf-map-secondary,.lf-create-shop .cancel-btn,.lf-profile-secondary,.co-actions>button,.co-alerts-control,.ps-prompt-ideas>button):hover:not(:disabled) {
+  background:#fff!important;
+  border-color:var(--lf-action-border)!important;
+}
+#root :is(.sa-button,.co-alerts-control,.ps-prompt-ideas>button)[aria-pressed=true] {
+  background:#d3e3ec!important;
+  border-color:var(--lf-action-border)!important;
+}
+#root :is(.sd-text-button,.ad-text,.ad-text-button,.we-text-button,.customer-text,.sa-text-button,.mk-text,.lf-map-link,.dw-back){font-size:13px!important;font-weight:550;text-underline-offset:3px}
+#root :is(.sd-badge,.ad-badge,.customer-status){font-size:12px;font-weight:550;line-height:1.4;letter-spacing:normal;border-radius:6px}
+#root :is(.sd-notice,.ad-notice,.customer-error,.customer-success){font-size:13px;line-height:1.6;border-radius:8px}
+#root :is(.sd-table,.ad-table){font-size:13px;line-height:1.55}
+#root :is(.sd-table,.ad-table) th{font-size:12px;font-weight:600;letter-spacing:normal;text-transform:none;color:#526473;border-bottom:1px solid var(--lf-border)}
+#root :is(.sd-table,.ad-table) td{border-bottom-color:var(--lf-border-soft);font-variant-numeric:tabular-nums}
+#root :is(.sd-product-name strong,.ad-table td>strong){font-size:14px;font-weight:550;line-height:1.5}
+#root :is(.sd-product-name small,.ad-table td small,.sd-order-date,.ad-pagination,.ad-detail-list,.ad-list-row small,.ad-activity-row small){font-size:12px;line-height:1.6}
+#root :is(.sd-order-card,.ad-list-row,.ad-activity-row,.customer-line,.customer-card-heading){border-color:var(--lf-border-soft)}
+#root :is(.sd-order-card,.ad-list-row) h3{font-size:16px;font-weight:600}
+#root :is(.sd-order-card,.ad-list-row) p{font-size:13px}
+#root :is(.sd-finance-head p,.sd-finance-metric>span,.ad-finance-breakdown,.ad-finance-note,.sd-finance-note){font-size:13px!important;line-height:1.6!important}
+#root .di-heading h2{font-size:19px!important;letter-spacing:-.025em!important}
+
+/* Marketplace cards, navigation and customer pages. */
+#root .mk-root{--line:var(--lf-border);--muted:var(--lf-muted)}
+#root :is(.mk-section,.mk-shop,.mk-product){border-color:var(--lf-border);border-radius:10px}
+#root .mk-product{box-shadow:0 1px 4px #11212d05}
+#root .mk-product:hover{border-color:var(--lf-border-strong);box-shadow:0 4px 12px #11212d0b}
+#root .mk-section-heading h2,#root .mk-section-title{font-size:22px;font-weight:600;letter-spacing:-.025em}
+#root .mk-product-name{font-size:14px;font-weight:550;line-height:1.5;letter-spacing:normal}
+#root .mk-product-info :is(h3,strong){letter-spacing:normal}
+#root .mk-product-info h3{font-size:14px;font-weight:550;line-height:1.5}
+#root .mk-product-info p,#root .mk-shop-info p{font-size:12px;line-height:1.6}
+#root .mk-product-price{font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.015em}
+#root .mk-intro-line h1{font-size:clamp(19px,2.2vw,25px);font-weight:600;letter-spacing:-.025em}
+#root .mk-intro-line>span,#root .mk-section-heading p{font-size:13px;line-height:1.6}
+#root .mh-search{border:1px solid #cbd5dd;border-radius:8px;box-shadow:none}
+#root .mh-search input,#root .mh-search input::placeholder{font-size:14px;font-weight:400;letter-spacing:normal}
+#root .mh-search:focus-within{border-color:#789bb1;box-shadow:0 0 0 3px #ffffff18}
+#root .mk-root .mh-action{font-size:13px;font-weight:550;letter-spacing:normal;border:1px solid #ffffff40;border-radius:8px;text-shadow:none;box-shadow:none}
+#root .mh-location-card{border:1px solid #ffffff40;border-radius:8px;box-shadow:none}
+#root .mh-account-panel{border:1px solid var(--lf-border);border-radius:12px;box-shadow:0 12px 32px #11212d18}
+#root .mh-account-panel :is(a,button){font-size:13px;font-weight:500}
+#root .mk-root .cn-item{font-size:13px;font-weight:500;letter-spacing:normal}
+#root .mk-category-nav{border-radius:10px;border-color:#ffffff24;box-shadow:none}
+#root .mh-ticker-group>span{font-weight:450;letter-spacing:normal}
+#root .mk-poster h2{font-weight:600;letter-spacing:-.035em;line-height:1.15}
+#root .mk-poster p{font-size:13px;line-height:1.65}
+#root .mk-poster strong{font-size:12px;font-weight:600}
+#root .customer-root h1{font-size:clamp(27px,3.2vw,38px);letter-spacing:-.035em}
+#root .customer-root h2{font-size:23px}
+#root .customer-kicker{letter-spacing:.06em}
+#root .pd-specs>div{border-color:var(--lf-border-soft)}
+#root :is(.co-bill,.co-payment,.co-methods,.customer-delivery-note,.pg-gallery){border:1px solid var(--lf-border);border-radius:10px}
+#root :is(.co-address,.co-checkout,.co-cart-delivery,.co-payment) p{font-size:13px;line-height:1.65}
+#root .co-bill>div{font-size:13px;font-variant-numeric:tabular-nums}
+#root .co-bill .co-bill-total{font-size:17px;border-top-color:var(--lf-border)}
+
+/* Theme-owned colors and shape controls remain the storefront's source of truth. */
+#root .sf-root{--sf-line:color-mix(in srgb,var(--sf-text) 18%,transparent)}
+#root .sf-root :is(.sf-button,.sf-secondary,.sf-filter,.sf-sort){font-weight:550;letter-spacing:normal}
+#root .sf-root :is(.sf-product,.sf-detail-photo,.cx-product-gallery button){border-color:var(--sf-line)}
+#root .sf-root :is(input,select,textarea):focus-visible{outline:2px solid var(--sf-primary);outline-offset:2px}
+#root .sf-root .sf-detail-description{line-height:1.75;font-size:14px!important;opacity:1}
+#root .sf-root :is(.sf-text-button,.cx-quiet-link,.sf-remove){font-size:13px!important;line-height:1.5}
+#root .sf-root :is(.sf-add,.sf-card-visit){min-height:34px}
+#root .sf-root .sf-product-name{font-size:14px!important;line-height:1.5!important;letter-spacing:normal}
+#root .sf-root .sf-footer-grid :is(a,button){font-size:12px!important;line-height:1.6}
+#root .sf-root .sf-availability{font-size:13px!important}
+#root :is(.ad-footer,.sd-toolbar>span,.ad-filters>label,.ad-search-label){font-size:12px;letter-spacing:normal;line-height:1.6}
+/* Keep both location lines inside the compact 40px navigation control. */
+#root .mh-location-card{display:grid;grid-template-columns:minmax(0,1fr) 76px;align-items:center;gap:0;height:40px;min-height:40px;min-width:0}
+#root .mk-root .mh-location-main{display:grid;grid-template-columns:20px minmax(0,1fr) 9px;align-items:center;gap:7px;width:100%;min-width:0;height:38px;padding:4px 8px}
+#root .mh-location-main>span:nth-child(2){display:grid;gap:1px;min-width:0;text-align:left}
+#root .mh-location-main small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;font-weight:450;letter-spacing:.01em;line-height:12px;margin:0}
+#root .mh-location-main strong{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:550;line-height:16px}
+#root .mh-location-icon{width:20px;height:26px;border:0;background:none}
+#root .mh-location-icon svg{width:18px;height:18px}
+#root .mh-chevron{font-size:13px;line-height:16px}
+#root .mh-location-bottom{display:flex;align-items:center;justify-content:center;min-width:0;max-width:none;width:auto;height:26px;padding:0 7px;border-top:0;border-left:1px solid #ffffff26}
+#root .mk-root .mh-location-bottom button{display:inline-flex;align-items:center;justify-content:center;width:100%;gap:5px;font-size:11px;line-height:16px;white-space:nowrap;padding:0}
+#root .lf-toast-stack{font-family:var(--lf-font);letter-spacing:normal}
+
+#root :is(.lf-map-frame,.pv-editor-option,.pv-variant-row,.pv-custom-editor,.pd-thumbnails button){border-color:var(--lf-border);border-width:1px;border-radius:8px}
+#root :is(.lf-map-help,.lf-route-summary,.pv-small-note,.pv-variant-meta){font-size:12px;line-height:1.6;letter-spacing:normal}
+#root .pv-option-group button{font-size:13px;font-weight:500;border-width:1px;border-radius:6px}
+#root .pv-option-group button[aria-pressed=true]{border-color:var(--lf-ink)}
+#root :is(.mk-dialog,.lf-location-picker){border:1px solid var(--lf-border);border-radius:14px}
+#root .mk-dialog h2{font-size:24px;font-weight:600}
+#root .lf-auth-card{border:1px solid #ffffff24}
+#root .lf-auth :is(h1,h2){font-family:var(--lf-font);line-height:1.2}
+#root .lf-auth p{line-height:1.65}
+#root .lf-auth :is(button,label){font-weight:550;text-shadow:none}
+#root .lf-profile :is(h1,h2,h3),#root .lf-create-shop :is(h1,h2,h3){letter-spacing:-.025em;line-height:1.3;font-weight:650}
+#root .lf-create-shop label{font-weight:550!important;letter-spacing:normal}
+#root .lf-profile button,#root .lf-create-shop button{font-family:var(--lf-font);font-weight:550;text-shadow:none}
+
+@media(min-width:1101px){
+  #root .mh-inner{grid-template-columns:190px 260px minmax(180px,1fr) auto}
+}
+@media(min-width:1101px) and (max-width:1250px){
+  #root .mh-inner{grid-template-columns:170px 240px minmax(160px,1fr) auto;gap:12px;padding-inline:22px}
+}
+
+@media(max-width:760px){
+  #root :is(.sd-page-heading,.ad-heading,.we-heading) h1{font-size:27px}
+  #root :is(.sd-sidebar,.ad-sidebar) nav>button{font-size:13px}
+  #root :is(.sd-metric,.ad-metric){padding:18px}
+  #root :is(.sd-metric,.ad-metric)>strong{font-size:27px}
+  #root :is(.sd-metric,.ad-metric)>small{font-size:12px}
+  #root :is(.sd-table,.ad-table) td::before{font-size:12px;font-weight:550;letter-spacing:normal}
+  #root :is(.sd-form-intro,.ad-form-shell>aside){border-right:0;border-bottom:1px solid #ffffff14}
+  #root .mk-poster p{font-size:12px}
+  #root .mk-product-info h3{font-size:13px}
+  #root .mk-root .cn-item{font-size:12px}
+  #root .mk-root .mh-action{font-size:12px}
+  #root .sf-root .sf-product-name{font-size:13px!important}
+  #root .lf-auth{position:absolute;align-items:flex-start;overflow:auto;padding:20px 16px}
+  #root .lf-auth-card{height:auto;min-height:0;max-width:520px;flex-direction:column}
+  #root .lf-auth-brand{padding:24px;border-radius:16px 16px 0 0;flex:initial}
+  #root .lf-auth-brand h1{font-size:30px;margin-bottom:10px}
+  #root .lf-auth-brand p{font-size:13px;margin-bottom:0}
+  #root .lf-auth-brand ul{display:none}
+  #root .lf-auth-form{padding:28px 24px;border-radius:0 0 16px 16px;flex:initial}
+}
+@media(max-width:600px){
+  :root{--lf-field-size:16px}
+  #root .lf-auth :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=color]):not([type=range]),textarea,select){font-size:16px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #root :is(input,textarea,select){transition:none}
+}
+
+
+#root :is(.sf-button,.sf-outline,.sf-add,.sf-card-visit,.sf-filter,.sf-sort) {
+  border-radius:var(--lf-control-radius)!important;
+  font-family:var(--lf-font)!important;
+  font-size:13px!important;
+  font-weight:600;
+  line-height:1.4;
+}
+#root .sf-root :is(.sf-button,.sf-add):not(.sf-outline) {
+  background-image:linear-gradient(135deg,#ffffff0d,#0000000d);
+}
+#root .lf-create-shop input[name=subdomain] {
+  border-radius:var(--lf-control-radius) 0 0 var(--lf-control-radius)!important;
+}
+#root .lf-create-shop input[name=subdomain]+span {
+  border-left:0!important;
+  border-radius:0 var(--lf-control-radius) var(--lf-control-radius) 0!important;
+  display:flex;
+  align-items:center;
+}
+#root :is(.mk-root,.customer-root,.lf-dashboard,.ad-root,.we-root,.lf-profile,.lf-create-shop,.sa-page,.sf-root,.dw-modal)
+  input[type=file]:not(.lf-auth *)::file-selector-button {
+  font:600 13px/1.4 var(--lf-font);
+  color:var(--lf-ink);
+  background:var(--lf-action-soft);
+  border:1px solid var(--lf-border-strong);
+  border-radius:var(--lf-control-radius);
+  padding:8px 12px;
+  margin-inline-end:10px;
+}
+
+/* Product facts, labels and supporting copy remain readable in compact layouts. */
+#root :is(.mk-product-brand,.mk-product-unit,.mk-product-seller,.mk-stock,.mk-delivery-note,.sf-product-unit,.sa-product-details>small,.sa-product-price>small,.customer-line small) {
+  font-size:12px;
+  line-height:1.5;
+  letter-spacing:normal;
+}
+#root :is(.mk-product-brand,.mk-delivery-note,.mk-product-compare,.mk-stock,.mk-footer-bottom){font-size:12px}
+#root .mk-product-brand{text-transform:none}
+#root :is(.sd-order-date,.di-card small,.ad-detail-list,.customer-muted,.mk-muted,.sf-detail-meta,.we-hint,.ps-hint,.ba-log,.dw-heading p) {
+  font-size:13px;
+  line-height:1.6;
+  letter-spacing:normal;
+}
+#root :is(.mk-results-tools,.mk-field,.mk-radius-help,.lf-map-help,.pv-small-note,.dw-breadcrumb,.customer-support-form small){font-size:13px}
+#root .sa-servings input{width:4.15rem}
+#root .ba-review label:first-child{min-width:0;max-width:100%}
+#root .mk-root .mk-product-name{font-size:14px;letter-spacing:normal}
+#root :is(.mk-how,.mh-suggestions-heading){font-size:13px}
+#root :is(.ad-workspace-label,.di-period,.di-day-labels,.di-empty,.di-breakdown-note,.co-alerts-note,.co-alerts-status,.sd-stock-number small,.sd-delivery p,.sd-finance-metric small,.mk-shop-state,.mk-shop-copy>small,.mk-shop-state small,.sf-catalog-summary,.sf-search-results small,.sf-delivery-caption,.sf-catalog-filters>label>span,.pv-editor-option small,.pv-personalisation small,.we-preview-toolbar,.we-browser-bar) {
+  font-size:12px;
+  line-height:1.55;
+  letter-spacing:normal;
+}
+#root .mk-root .mk-product-action{font-size:12px}
+#root .mk-root .mh-suggestion-copy small{font-size:12px}
+#root :is(.sf-root .sf-stock-label,.sf-root .sf-saving-label){font-size:12px;letter-spacing:normal}

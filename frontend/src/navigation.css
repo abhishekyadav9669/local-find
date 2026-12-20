@@ -1,0 +1,155 @@
+:root {
+  --lf-nav-surface: linear-gradient(110deg,#0b1822 0%,#172b37 58%,#213847 100%);
+  --lf-nav-action: linear-gradient(120deg,#20374499,#07151dcc);
+  --lf-nav-hover: #29424f;
+  --lf-nav-line: #ffffff40;
+  --lf-nav-focus: #dcebf2;
+  --lf-nav-radius: 8px;
+  --lf-nav-height: 40px;
+}
+
+#root .lf-nav-surface {
+  background: var(--lf-nav-surface);
+  color: #fff;
+}
+
+#root .lf-nav-surface .lf-nav-action {
+  box-sizing: border-box;
+  min-height: var(--lf-nav-height);
+  padding: 0 14px;
+  border: 1px solid var(--lf-nav-line);
+  border-radius: var(--lf-nav-radius);
+  background: var(--lf-nav-action);
+  color: #fff !important;
+  font: 550 13px/1.35 var(--lf-font) !important;
+  letter-spacing: normal;
+  text-decoration: none;
+  box-shadow: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#root .lf-nav-surface .lf-nav-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+#root .lf-nav-surface .lf-nav-action:hover:not(:disabled) {
+  background: var(--lf-nav-hover);
+  border-color: #a5b8c3;
+  opacity: 1;
+  transform: none;
+  box-shadow: none;
+}
+
+#root .lf-nav-surface .lf-nav-action:is([aria-current="page"],[aria-pressed="true"],[aria-expanded="true"]) {
+  background: var(--lf-nav-hover);
+  border-color: #a5b8c3;
+  opacity: 1;
+  box-shadow: inset 0 -2px #bdcdd3;
+}
+
+#root .lf-nav-surface :is(.lf-nav-action,.lf-nav-brand):focus-visible {
+  outline: 2px solid var(--lf-nav-focus);
+  outline-offset: 2px;
+}
+
+#root .lf-nav-surface .lf-nav-action:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+.lf-page-nav-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.lf-page-nav-inner {
+  box-sizing: border-box;
+  max-width: 1600px;
+  min-height: 66px;
+  margin-inline: auto;
+  padding: 10px clamp(16px, 3vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+#root .lf-nav-brand {
+  color: #fff;
+  font: 750 clamp(19px, 2.4vw, 27px)/1.15 var(--lf-font);
+  letter-spacing: -.035em;
+  text-decoration: none;
+}
+
+.lf-nav-actions {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#root .lf-nav-surface .lf-nav-action-icon {
+  width: var(--lf-nav-height);
+  padding-inline: 0;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+#root :is(.sd-topbar,.ad-topbar).lf-nav-surface {
+  box-sizing: border-box;
+  min-height: 66px;
+  padding: 10px 16px;
+  border: 1px solid var(--lf-nav-line);
+  border-radius: var(--lf-nav-radius);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#root .sd-main > .sd-topbar {
+  margin-block-start: clamp(32px, 3.8vw, 72px);
+  padding-inline: clamp(16px, 1.25vw, 24px);
+}
+#root :is(.sd-topbar,.ad-topbar) strong { color: #fff; }
+#root :is(.sd-topbar,.ad-topbar) > div { gap: 8px; flex-wrap: wrap; min-width: 0; }
+#root .ad-topbar form { display: flex; gap: 4px; padding: 3px; border-radius: 8px; background: #fff; }
+#root .ad-topbar input { width: clamp(135px, 16vw, 240px); padding: 6px 9px; border: 0; background: #fff; min-height: 32px; }
+#root .ad-topbar .lf-nav-action-icon { position: static; width: 32px; min-height: 32px; }
+#root :is(.sd-sidebar,.ad-sidebar) nav { gap: 6px; }
+#root :is(.sd-sidebar,.ad-sidebar,.lf-profile-menu) nav .lf-nav-action { justify-content: flex-start; }
+#root :is(.sd-sidebar,.ad-sidebar,.lf-profile-menu) nav .lf-nav-action:focus-visible { outline-offset: -3px; }
+#root .lf-profile-menu nav { display: grid; gap: 6px; padding: 10px; border-radius: var(--lf-nav-radius); }
+#root .lf-profile-menu nav button { width: 100%; }
+
+#root .we-gallery-header.lf-nav-surface { border-radius: var(--lf-nav-radius); padding: 12px 16px; }
+#root .we-gallery-header.lf-nav-surface :is(p,label) { color: #dcebf2; }
+
+#root .mk-mobile-nav.lf-nav-surface > .lf-nav-action {
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 8px;
+  min-width: 58px;
+  font-size: 11px !important;
+}
+
+@media (max-width: 760px) {
+  #root .sd-main > .sd-topbar { margin-block-start: 16px; }
+  #root .ad-topbar form { max-width: 100%; }
+  #root .ad-topbar input { flex: 1 1 auto; }
+  #root .lf-nav-surface .lf-nav-action { padding-inline: 10px; font-size: 12px !important; }
+  #root .lf-nav-surface .lf-nav-action-icon { padding-inline: 0; }
+}
+
+@media (max-width: 650px) {
+  #root .mh-inner .mh-action { width: 38px; padding-inline: 0; }
+  .lf-page-nav-inner { min-height: 60px; gap: 8px 14px; }
+}
+
+@media (max-width: 360px) {
+  #root .mh-inner .mh-action { width: 34px; }
+}

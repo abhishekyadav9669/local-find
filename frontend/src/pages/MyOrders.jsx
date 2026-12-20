@@ -1,0 +1,28 @@
+import PageNavigation from '../components/PageNavigation';
+import {useFeedbackState} from '../feedback/useFeedbackState';
+import OrderOptions from '../variants/OrderOptions';
+import {useEffect,useState} from 'react';
+import {Link,useLocation,useNavigate} from 'react-router-dom';
+import {customerApi,loginForCheckout} from '../auth/customerSession';
+import './customer.css';
+import PaymentPanel from '../commerce/PaymentPanel';
+import {QuoteBill} from '../commerce/Checkout';
+const steps=['Pending','Accepted','Out for Delivery','Delivered'];
+const money=v=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(v);
+export default function MyOrders({shopSubdomain}){
+  const navigate=useNavigate(),location=useLocation();
+  const [orders,setOrders]=useState([]),[loading,setLoading]=useState(true),[error,setError]=useFeedbackState('error',''),[filter,setFilter]=useState('All'),[busy,setBusy]=useState(''),[notice,setNotice]=useFeedbackState('success','');
+  useEffect(()=>{
+    const controller=new AbortController();
+    const load=()=>customerApi('/my/orders',{signal:controller.signal}).then(data=>{setOrders(data);setError('');}).catch(e=>{if(e.name==='AbortError')return;if(e.status===401)loginForCheckout(navigate,'/orders');else setError(e.message);}).finally(()=>{if(!controller.signal.aborted)setLoading(false);});
+    load();const timer=setInterval(load,10000);return()=>{controller.abort();clearInterval(timer);};
+  },[navigate]);
+  const cancel=async order=>{
+    if(busy||!window.confirm('Cancel this order request?'))return;setBusy(order._id);setError('');setNotice('');
+    try{await customerApi('/my/orders/'+order._id+'/cancel',{method:'POST'});setOrders(await customerApi('/my/orders'));setNotice(order.stockTracked?'Order cancelled. Reserved stock has been returned to the store.':'Order request cancelled.');}
+    catch(e){if(e.status===401)loginForCheckout(navigate,'/orders');else{setError(e.message);setOrders(await customerApi('/my/orders').catch(()=>orders));}}finally{setBusy('');}
+  };
+  const home=shopSubdomain?'/':location.state?.storeReturn||'/';
+  const visible=orders.filter(o=>(!shopSubdomain||o.shopId?.subdomain===shopSubdomain)&&(filter==='All'||(filter==='Active'?!['Delivered','Cancelled'].includes(o.status):['Delivered','Cancelled'].includes(o.status))));
+  return <div className="customer-root"><PageNavigation brandTo={home} brandLabel={shopSubdomain ? "Back to store" : "Local Find."}><Link className="lf-nav-action" to={home}>Continue shopping</Link></PageNavigation><main className="customer-main"><h1>My orders</h1><p className="customer-muted">Open an order to check its status or contact the shop.</p><div className="customer-filters" aria-label="Order filters">{['All','Active','Past'].map(s=><button aria-pressed={filter===s} key={s} onClick={()=>setFilter(s)}>{s}</button>)}</div>{error&&<p role="alert" className="customer-error">{error}</p>}{notice&&<p role="status" className="customer-success">{notice}</p>}{loading?<p role="status">Loading your orders…</p>:!visible.length?<div className="customer-empty"><h2>No orders in this view.</h2><Link className="customer-button" to={home}>Find something nearby →</Link></div>:visible.map(o=><article className="customer-card" key={o._id}><div className="customer-card-heading"><div><span className="customer-kicker">ORDER #{o._id.slice(-6).toUpperCase()}</span><h2>{o.shopId?.shopName||'Local store'}</h2><p>These products are supplied by this shop.</p><p>{new Date(o.createdAt).toLocaleString('en-IN')}</p></div><span className={'customer-status '+(o.status==='Cancelled'?'cancelled':'')}>{o.status}</span></div>{o.status!=='Cancelled'&&<ol className="customer-timeline">{steps.map((step,index)=><li key={step} className={index<=steps.indexOf(o.status)?'complete':''} aria-current={o.status===step?'step':undefined}><span>{index+1}</span>{step}</li>)}</ol>}<details open><summary>Order details · {money(o.totalAmount)}</summary>{o.items.map((i,index)=><div className="customer-line" key={index}><div><span>{i.qty} × {i.name}</span><OrderOptions item={i}/></div><strong>{money(i.qty*i.price)}</strong></div>)}<div className="customer-address"><div><span className="customer-kicker">Delivery details</span><p>{o.customerName} · {o.customerPhone}<br/>{o.customerAddress}</p></div><div><span className="customer-kicker">Order total</span><p><strong>{money(o.totalAmount)}</strong><br/>{o.checkout?'Includes the delivery charge shown below.':'Historical order; contact the shop about delivery.'}</p></div></div>{o.checkout&&<QuoteBill quote={{subtotal:o.checkout.subtotal,delivery:o.checkout.delivery,total:o.totalAmount}}/>}{o.statusHistory?.length>0&&<ul className="customer-history">{o.statusHistory.map((h,index)=><li key={index}>{h.status} <time>{new Date(h.at).toLocaleString('en-IN')}</time></li>)}</ul>}</details><PaymentPanel order={o} onUpdate={updated=>setOrders(list=>list.map(v=>v._id===updated._id?{...v,...updated,shopId:v.shopId}:v))}/><div className="customer-actions"><Link className="customer-secondary" to={"/support?order="+o._id}>Get help</Link>{o.shopId?.subdomain&&<Link className="customer-secondary" to={shopSubdomain?'/products':'/shop/'+o.shopId.subdomain+'/products'}>Shop again</Link>}{Boolean(o.shopId?.whatsapp)&&<a className="customer-secondary" href={'tel:'+o.shopId.whatsapp}>Call this shop</a>}{o.status==='Pending'&&<button className="customer-text" disabled={Boolean(busy)} onClick={()=>cancel(o)}>{busy===o._id?'Cancelling…':'Cancel request'}</button>}</div>{o.status==='Accepted'&&<p className="customer-muted">The shop has accepted this order. Please call them for any changes.</p>}</article>)}</main></div>;
+}

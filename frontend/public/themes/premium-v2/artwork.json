@@ -1,0 +1,106 @@
+[
+  {
+    "family": "grocery",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent grocery shop website hero photograph, landscape 1536x1024. Photorealistic editorial still life of beautiful Indian pantry ingredients and seasonal produce: a woven bag of vibrant leafy greens, tomatoes, citrus, a small glass milk bottle, lentils in a ceramic bowl, arranged naturally on a warm off-white stone kitchen counter. Botanical deep green backdrop at right, soft morning side light, rich tactile detail, art directed for an upscale neighbourhood market. Leave left third quieter off-white with gentle shadows for HTML headline overlay; objects mostly centre and right, all important subjects within middle 70 percent for responsive crop. Restrained, authentic, crisp commercial photography. No text, no logos, no watermark, no discount badges, no collage.",
+    "file": "grocery.webp",
+    "url": "/themes/premium-v2/grocery.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "electronics",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent electronics shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. A sculptural graphite over-ear headphone and sleek silver laptop with screen turned away, small wireless speaker, studio product campaign on charcoal and petrol blue architectural plinths. Controlled rim light, deep contrast, tactile aluminium and mesh, no glowing futuristic shapes. Products at centre-right, generous dark space at left. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "electronics.webp",
+    "url": "/themes/premium-v2/electronics.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "fashion",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent fashion shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Indian fashion editorial: two adult Indian models in contemporary unbranded linen separates, one warm ivory and one muted terracotta, walking calmly through a sunlit sandstone architectural courtyard. Full length, relaxed premium tailoring, natural fabric texture, warm cinematic daylight, generous uncluttered architectural space at left. Editorial luxury clothing campaign. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "fashion.webp",
+    "url": "/themes/premium-v2/fashion.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "bakery",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent bakery shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Artisan bakery campaign: flaky golden croissants, sourdough loaf with flour crust, a slice of berry cake and small patisserie on a rustic walnut counter with cream linen. Warm morning window light, visible real crumbs, restrained arrangement, dark caramel backdrop. No people, no packaging. Rich honest food photography. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "bakery.webp",
+    "url": "/themes/premium-v2/bakery.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "pharmacy",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent pharmacy shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Calm premium neighbourhood pharmacy still life: unbranded digital thermometer, compact blood pressure monitor with blank inactive screen, folded cotton towels, simple first aid box with a small teal cross, translucent amber bottle without label, small eucalyptus stem. Clean pale sea-glass and white background, pristine soft daylight, no pills or claims or text. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "pharmacy.webp",
+    "url": "/themes/premium-v2/pharmacy.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "hardware",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent hardware shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Premium trade supplier commercial still life: precise stainless steel pliers, professional black and burnt-orange cordless drill, tape measure, neatly arranged metal bolts and oak offcut on a charcoal workbench. Directional workshop daylight, authentic tool textures and metal, objects mainly at centre-right, deep dark negative space to left, no logos. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "hardware.webp",
+    "url": "/themes/premium-v2/hardware.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "beauty",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent beauty shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Premium beauty campaign still life: a sculptural frosted glass skincare bottle without text, cream cosmetic jar, rose lipstick, pale peach flower on warm blush travertine with silk in background. Soft natural window light, subtle shadows, rich realistic glass and cream materials. Objects at centre-right, empty warm blush space left, elegant editorial beauty photography. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "beauty.webp",
+    "url": "/themes/premium-v2/beauty.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "furniture",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent furniture shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Architectural interiors magazine photograph of an inviting refined Indian contemporary living room: warm ivory boucle sofa, walnut coffee table, terracotta ceramic vase, tall plant, natural jute rug, soft linen curtains, large windows and limewashed wall. Wide considered composition, tactile natural materials, afternoon sun, no people or text. Warm modern luxury, not overly staged. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "furniture.webp",
+    "url": "/themes/premium-v2/furniture.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "sports",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent sports shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Premium sports equipment campaign: a black and cream football, professional cricket bat leaning diagonally, racket and unbranded running shoes on a deep navy sports-court setting with crisp white court line. Directional stadium-like lighting, bold dimensional clean arrangement, product textures sharp, no smoke, no text or logos, dynamic sports brand editorial. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "sports.webp",
+    "url": "/themes/premium-v2/sports.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "footwear",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent footwear shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Luxury sneaker campaign studio photograph: pair of sculptural unbranded cream and forest green everyday sneakers on warm pale clay architectural steps, one shoe in side profile at centre-right, clean sculpted shadow, beautiful suede and textile textures, sole construction realistic, subtle warm orange backdrop, quiet room on left, no text or logos. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "footwear.webp",
+    "url": "/themes/premium-v2/footwear.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "jewelry",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent jewelry shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Fine jewellery editorial still life: delicate gold necklace with small emerald gemstone, gold hoops and simple gold ring artfully arranged on warm ivory silk and textured limestone, dramatic soft light with subtle glints, dark olive shadow backdrop, sophisticated intimate luxury, close-up genuine metal details, no text or logos or hands. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "jewelry.webp",
+    "url": "/themes/premium-v2/jewelry.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "books",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent books shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Independent bookshop editorial photograph: thoughtful stack of beautiful unbranded books with blank cream, olive and rust spines, open book with no readable text, small ceramic coffee cup on a walnut reading desk beside sunlit window, blurred warm bookshelves behind, intimate natural light, sophisticated literary mood, no people or logos. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "books.webp",
+    "url": "/themes/premium-v2/books.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  },
+  {
+    "family": "toys",
+    "prompt": "Use case: ads-marketing. Asset type: premium independent toys shop website hero artwork. Photorealistic professional commercial/editorial photography, landscape 1536x1024. Premium creative toy shop campaign still life: beautifully made colourful wooden stacking rainbow, miniature wooden train, soft plush teddy, simple building blocks, a small art sketchbook on buttery pale yellow background. Cheerful coral, sage, mustard and powder blue accents. Tactile crafted materials, bright soft daylight, natural playful arrangement, no text or logos or children. All important subjects in central 75 percent for responsive crop. Exquisite detail, clean commercially usable composition. No text, letters, watermarks, fake logos, sales badges, collage, graphic overlays, or illustration.",
+    "file": "toys.webp",
+    "url": "/themes/premium-v2/toys.webp",
+    "tool": "Built-in imagegen",
+    "purpose": "Illustrative category campaign photography, not a photograph of merchant premises or inventory."
+  }
+]

@@ -1,0 +1,22 @@
+.pg-gallery{min-width:0;padding:20px;border:1px solid #d3dfe4;border-radius:16px;background:#f8fafb;color:#11212d}
+.pg-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:16px}
+.pg-heading h4{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0;font-size:15px;font-weight:650;letter-spacing:-.2px}
+.pg-heading h4 span{padding:4px 8px;border-radius:6px;background:#e8eef1;color:#4a5c6a;font-size:11px;font-weight:500;letter-spacing:0}
+.pg-heading p,.pg-hint{margin:8px 0 0;color:#526775;font-size:12px;line-height:1.6}
+.pg-count{flex-shrink:0;font-size:12px;font-weight:600;color:#526775}
+.pg-gallery .pg-upload{position:relative;display:flex;align-items:center;gap:14px;padding:20px;border:1px dashed #a9bdc8;border-radius:12px;background:#fff;cursor:pointer;overflow:hidden}
+.pg-upload:hover{border-color:#11212d;background:#f1f6f8}
+.pg-upload:focus-within{outline:2px solid #253745;outline-offset:3px}
+.pg-upload-icon{display:grid;place-items:center;flex:0 0 40px;height:40px;background:#11212d;border-radius:10px;color:white;font-size:25px;font-weight:400}
+.pg-upload strong{display:block;font-size:14px;font-weight:600;line-height:1.5}
+.pg-upload small{display:block;margin-top:4px;font-size:12px;color:#526775;line-height:1.6}
+.pg-gallery .pg-upload input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0;padding:0}
+.pg-disabled{opacity:.6;cursor:default}
+.pg-previews{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:12px;list-style:none;padding:0;margin:16px 0}
+.pg-previews li{min-width:0;overflow:hidden;border:1px solid #d3dfe4;border-radius:10px;background:white}
+.pg-previews img{display:block;width:100%;height:125px;object-fit:contain;background:white;padding:8px;box-sizing:border-box}
+.pg-previews li>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;padding:9px;border-top:1px solid #e7edef;font-size:11px;color:#526775}
+.pg-gallery .pg-previews button{border:0;padding:4px;background:transparent;color:#8f3346;font:inherit;font-weight:600;cursor:pointer}
+.pg-previews button:focus-visible{outline:2px solid #253745;outline-offset:2px}
+.pg-gallery .pg-error{margin:12px 0;color:#a52e42;font-size:12px;line-height:1.5}
+@media(max-width:480px){.pg-gallery{padding:14px}.pg-gallery .pg-upload{padding:14px;gap:10px}.pg-previews{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,444 @@
+{
+  "fashion": [
+    {
+      "_id": "6ad07b1f456a8d373ff1ae2d",
+      "name": "Classic Cotton T-Shirt",
+      "price": 399,
+      "mrp": 475,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 47,
+      "brand": "CampusWear Demo",
+      "description": "Classic Cotton T-Shirt, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Everyday essentials",
+      "imageUrl": "/demo-products/premium-v1/21.webp",
+      "attributes": [
+        {
+          "label": "Available sizes",
+          "value": "S, M, L, XL"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1f456a8d373ff1ae30",
+      "name": "Cotton Printed Kurti",
+      "price": 799,
+      "mrp": 945,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 56,
+      "brand": "CampusWear Demo",
+      "description": "Cotton Printed Kurti, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Everyday essentials",
+      "imageUrl": "/demo-products/premium-v1/24.webp",
+      "attributes": [
+        {
+          "label": "Available sizes",
+          "value": "S, M, L, XL"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1f456a8d373ff1ae33",
+      "name": "Lightweight Denim Jacket",
+      "price": 1799,
+      "mrp": 2125,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 20,
+      "brand": "CampusWear Demo",
+      "description": "Lightweight Denim Jacket, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "New arrivals",
+      "imageUrl": "/demo-products/premium-v1/27.webp",
+      "attributes": [
+        {
+          "label": "Available sizes",
+          "value": "M, L, XL"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1f456a8d373ff1ae36",
+      "name": "Printed Cotton Scarf",
+      "price": 299,
+      "mrp": 355,
+      "unit": "Piece",
+      "inStock": false,
+      "stockQuantity": 0,
+      "brand": "CampusWear Demo",
+      "description": "Printed Cotton Scarf, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Accessories",
+      "imageUrl": "/demo-products/premium-v1/30.webp",
+      "attributes": [
+        {
+          "label": "Dimensions",
+          "value": "180 x 70 cm"
+        }
+      ],
+      "saleMode": "purchase"
+    }
+  ],
+  "grocery": [
+    {
+      "_id": "6ad07b1d456a8d373ff1adfd",
+      "name": "Toor Dal",
+      "price": 165,
+      "mrp": 195,
+      "unit": "1 kg",
+      "inStock": true,
+      "stockQuantity": 19,
+      "brand": "Campus Pantry Demo",
+      "description": "Toor Dal, 1 kg. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Staples",
+      "imageUrl": "/demo-products/premium-v1/01.webp",
+      "attributes": [
+        {
+          "label": "Pack size",
+          "value": "1 kg"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1d456a8d373ff1ae00",
+      "name": "Full Cream Milk",
+      "price": 34,
+      "mrp": 45,
+      "unit": "500 ml",
+      "inStock": true,
+      "stockQuantity": 28,
+      "brand": "Campus Pantry Demo",
+      "description": "Full Cream Milk, 500 ml. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Dairy & eggs",
+      "imageUrl": "/demo-products/premium-v1/04.webp",
+      "attributes": [
+        {
+          "label": "Pack size",
+          "value": "500 ml"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1d456a8d373ff1ae03",
+      "name": "Tea Leaves",
+      "price": 125,
+      "mrp": 150,
+      "unit": "250 g",
+      "inStock": true,
+      "stockQuantity": 37,
+      "brand": "Campus Pantry Demo",
+      "description": "Tea Leaves, 250 g. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Staples",
+      "imageUrl": "/demo-products/premium-v1/07.webp",
+      "attributes": [
+        {
+          "label": "Pack size",
+          "value": "250 g"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1d456a8d373ff1ae06",
+      "name": "Liquid Dishwash",
+      "price": 115,
+      "mrp": 140,
+      "unit": "500 ml",
+      "inStock": false,
+      "stockQuantity": 0,
+      "brand": "Campus Pantry Demo",
+      "description": "Liquid Dishwash, 500 ml. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Household",
+      "imageUrl": "/demo-products/premium-v1/10.webp",
+      "attributes": [
+        {
+          "label": "Pack size",
+          "value": "500 ml"
+        }
+      ],
+      "saleMode": "purchase"
+    }
+  ],
+  "electronics": [
+    {
+      "_id": "6ad07b1e456a8d373ff1ae15",
+      "name": "65W USB-C Laptop Charger",
+      "price": 1499,
+      "mrp": 1770,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 33,
+      "brand": "CampusTech Demo",
+      "description": "65W USB-C Laptop Charger, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Accessories",
+      "imageUrl": "/demo-products/premium-v1/11.webp",
+      "attributes": [
+        {
+          "label": "Power rating",
+          "value": "65 W"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1e456a8d373ff1ae18",
+      "name": "Bluetooth Headphones",
+      "price": 1799,
+      "mrp": 2125,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 42,
+      "brand": "CampusTech Demo",
+      "description": "Bluetooth Headphones, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Audio",
+      "imageUrl": "/demo-products/premium-v1/14.webp",
+      "attributes": [
+        {
+          "label": "Connection",
+          "value": "Bluetooth"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1e456a8d373ff1ae1b",
+      "name": "Compact USB Keyboard",
+      "price": 699,
+      "mrp": 825,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 51,
+      "brand": "CampusTech Demo",
+      "description": "Compact USB Keyboard, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Computers",
+      "imageUrl": "/demo-products/premium-v1/17.webp",
+      "attributes": [
+        {
+          "label": "Connection",
+          "value": "USB-A"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b1e456a8d373ff1ae1e",
+      "name": "4-Socket Extension Board",
+      "price": 599,
+      "mrp": 710,
+      "unit": "Piece",
+      "inStock": false,
+      "stockQuantity": 0,
+      "brand": "CampusTech Demo",
+      "description": "4-Socket Extension Board, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Accessories",
+      "imageUrl": "/demo-products/premium-v1/20.webp",
+      "attributes": [
+        {
+          "label": "Sockets",
+          "value": "4 sockets"
+        }
+      ],
+      "saleMode": "purchase"
+    }
+  ],
+  "sports": [
+    {
+      "_id": "6ad07b21456a8d373ff1ae5d",
+      "name": "Kashmir Willow Cricket Bat",
+      "price": 1799,
+      "mrp": 2125,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 30,
+      "brand": "CampusPlay Demo",
+      "description": "Kashmir Willow Cricket Bat, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Cricket",
+      "imageUrl": "/demo-products/premium-v1/41.webp",
+      "attributes": [
+        {
+          "label": "Size",
+          "value": "Full size"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b21456a8d373ff1ae60",
+      "name": "Badminton Racket Set",
+      "price": 899,
+      "mrp": 1065,
+      "unit": "Pair",
+      "inStock": true,
+      "stockQuantity": 39,
+      "brand": "CampusPlay Demo",
+      "description": "Badminton Racket Set, Pair. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Badminton",
+      "imageUrl": "/demo-products/premium-v1/44.webp",
+      "attributes": [
+        {
+          "label": "Contents",
+          "value": "2 rackets"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b21456a8d373ff1ae63",
+      "name": "Adjustable Skipping Rope",
+      "price": 199,
+      "mrp": 235,
+      "unit": "Piece",
+      "inStock": true,
+      "stockQuantity": 48,
+      "brand": "CampusPlay Demo",
+      "description": "Adjustable Skipping Rope, Piece. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Fitness",
+      "imageUrl": "/demo-products/premium-v1/47.webp",
+      "attributes": [
+        {
+          "label": "Length",
+          "value": "Adjustable up to 2.8 m"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b21456a8d373ff1ae66",
+      "name": "Neoprene Dumbbell Pair",
+      "price": 999,
+      "mrp": 1180,
+      "unit": "Pair",
+      "inStock": false,
+      "stockQuantity": 0,
+      "brand": "CampusPlay Demo",
+      "description": "Neoprene Dumbbell Pair, Pair. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Fitness",
+      "imageUrl": "/demo-products/premium-v1/50.webp",
+      "attributes": [
+        {
+          "label": "Weight",
+          "value": "2 kg each"
+        }
+      ],
+      "saleMode": "purchase"
+    }
+  ],
+  "books": [
+    {
+      "_id": "6ad07b20456a8d373ff1ae45",
+      "name": "Pride and Prejudice",
+      "price": 249,
+      "mrp": 295,
+      "unit": "Copy",
+      "inStock": true,
+      "stockQuantity": 16,
+      "brand": "Campus Books Demo",
+      "description": "Pride and Prejudice, Copy. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Fiction",
+      "imageUrl": "/demo-products/premium-v1/31.webp",
+      "attributes": [
+        {
+          "label": "Author",
+          "value": "Jane Austen"
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Binding",
+          "value": "Paperback"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b20456a8d373ff1ae48",
+      "name": "Alice in Wonderland",
+      "price": 225,
+      "mrp": 270,
+      "unit": "Copy",
+      "inStock": true,
+      "stockQuantity": 25,
+      "brand": "Campus Books Demo",
+      "description": "Alice in Wonderland, Copy. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Children",
+      "imageUrl": "/demo-products/premium-v1/34.webp",
+      "attributes": [
+        {
+          "label": "Author",
+          "value": "Lewis Carroll"
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Binding",
+          "value": "Paperback"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b20456a8d373ff1ae4b",
+      "name": "The Secret Garden",
+      "price": 239,
+      "mrp": 285,
+      "unit": "Copy",
+      "inStock": true,
+      "stockQuantity": 34,
+      "brand": "Campus Books Demo",
+      "description": "The Secret Garden, Copy. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Children",
+      "imageUrl": "/demo-products/premium-v1/37.webp",
+      "attributes": [
+        {
+          "label": "Author",
+          "value": "Frances Hodgson Burnett"
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Binding",
+          "value": "Paperback"
+        }
+      ],
+      "saleMode": "purchase"
+    },
+    {
+      "_id": "6ad07b20456a8d373ff1ae4e",
+      "name": "Around the World in Eighty Days",
+      "price": 259,
+      "mrp": 310,
+      "unit": "Copy",
+      "inStock": false,
+      "stockQuantity": 0,
+      "brand": "Campus Books Demo",
+      "description": "Around the World in Eighty Days, Copy. Demo listing for search, local price comparison and order testing. Sample price and category photo are illustrative; this is not a real merchant offer.",
+      "catalogCategory": "Fiction",
+      "imageUrl": "/demo-products/premium-v1/40.webp",
+      "attributes": [
+        {
+          "label": "Author",
+          "value": "Jules Verne"
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Binding",
+          "value": "Paperback"
+        }
+      ],
+      "saleMode": "purchase"
+    }
+  ]
+}

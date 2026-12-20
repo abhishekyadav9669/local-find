@@ -1,0 +1,86 @@
+[
+  {
+    "id": "welcome-1",
+    "name": "Neighbourhood groceries",
+    "layout": "wide",
+    "image": "/campaigns/premium-v1/welcome-1.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, very wide panoramic 3:1 composition. Fresh grocery shopping: a premium kraft grocery bag holding leafy spinach, baguette, tomatoes and carrots, with a clear glass milk bottle, apples, lemons and a simple cereal pouch neatly arranged at its base on a pale sage tabletop. Natural fresh textures, subtle sunlit shadow, inviting local market freshness. Background pale warm sage, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      2172,
+      724
+    ]
+  },
+  {
+    "id": "welcome-2",
+    "name": "Home and living",
+    "layout": "wide",
+    "image": "/campaigns/premium-v1/welcome-2.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, very wide panoramic 3:1 composition. A refined small contemporary living room vignette: elegant oatmeal boucle reading chair, walnut side table with three unbranded books and ceramic coffee cup, leafy indoor plant and a linen cushion. Soft daylight, warm tactile materials, upscale interior editorial photography. The chair and all furnishings cluster on the right, no window dominating. Background warm ivory beige, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      2164,
+      727
+    ]
+  },
+  {
+    "id": "edit-style",
+    "name": "Fashion",
+    "layout": "split",
+    "image": "/campaigns/premium-v1/edit-style.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, wide 2:1 composition. An elegant apparel still life on a cream studio surface: a folded soft sky-blue Oxford cotton shirt, folded navy polo shirt, neatly folded medium-indigo jeans, and a cream cotton scarf with muted small botanical patterns. No people, no mannequin, no hanger. Tactile natural fabric texture, warm fashion editorial lighting, restrained contemporary retail aesthetic. Background warm cream, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      1774,
+      887
+    ]
+  },
+  {
+    "id": "edit-tech",
+    "name": "Electronics",
+    "layout": "split",
+    "image": "/campaigns/premium-v1/edit-tech.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, wide 2:1 composition. A stylish carefully arranged technology still life: premium graphite over-ear headphones upright, slim silver laptop partly open, compact wireless mouse, a neatly coiled braided USB-C cable and a small matte-black charger. All devices unbranded, grounded on a softly lit ice-blue tabletop. Precision materials and premium commercial product lighting. Background pale blue grey, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      1774,
+      887
+    ]
+  },
+  {
+    "id": "bake",
+    "name": "Bakery",
+    "layout": "triple",
+    "image": "/campaigns/premium-v1/bake.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, landscape 3:2 composition. Artisan bakery still life: two flaky golden croissants, a small round sourdough loaf and two chocolate chip cookies on a single low matte cream ceramic tray, with a folded linen napkin. Close-up appetizing detailed pastry texture, gentle morning bakery light. No text, no store interior, no packaging, no extra tableware. Background warm pale biscuit, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "read",
+    "name": "Books",
+    "layout": "triple",
+    "image": "/campaigns/premium-v1/read.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, landscape 3:2 composition. A beautifully styled small stack of four unbranded hardcover books with sage, rust, warm cream and navy fabric bindings, one open book resting beside them and a simple pair of reading glasses. No readable titles. Sophisticated bookstore editorial still life, natural paper and cloth textures, soft daylight. Background pale muted sage, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "fix",
+    "name": "Hardware",
+    "layout": "triple",
+    "image": "/campaigns/premium-v1/fix.webp",
+    "prompt": "Use case: ads-marketing. Asset: professional ecommerce campaign PHOTOGRAPH for Local Find, landscape 3:2 composition. A precise premium home-improvement tool still life: one compact graphite cordless drill with muted yellow accents, small metal hammer, neatly coiled measuring tape, three drill bits and a small wooden block. Clean new unbranded tools, credible physical construction and sharp material detail, restrained commercial product lighting. Background pale cool stone blue, seamless and uncluttered. CRITICAL layout: keep the left 48 percent completely empty clean background, all subjects grouped in the right 50 percent with comfortable outer margins; leave top and bottom breathing room for responsive cropping. Eye-level or gentle elevated three-quarter commercial photography, realistic materials, carefully balanced product sizes, rich subtle shadows, editorial art direction. This is an image background: do NOT put any words, letters, logos, watermarks, labels, badge, graphical frame, CTA or layout panel in the image. No collages. No real brands. Extremely polished credible retail advertising photography.",
+    "source": "Generated with OpenAI Imagegen",
+    "originalSize": [
+      1536,
+      1024
+    ]
+  }
+]

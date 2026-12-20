@@ -1,0 +1,12 @@
+**/node_modules/
+**/dist/
+**/.env*
+!**/.env.example
+**/.local/
+**/.npm-cache/
+*.log
+*.onnx
+*.download
+*.bak
+*.zip
+compass-connections.json

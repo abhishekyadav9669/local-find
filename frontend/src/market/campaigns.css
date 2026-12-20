@@ -1,0 +1,78 @@
+/* Campaign copy stays editable in the home-page builder. */
+.mk-root .mk-campaign .mk-poster.mk-editorial{border:1px solid #11212d12;border-radius:16px;box-shadow:0 4px 18px #11212d05;transition:box-shadow .25s}
+.mk-editorial.mk-tone-sage{--poster-bg:#e7eee5;--poster-ink:#17382b}
+.mk-editorial.mk-tone-sand{--poster-bg:#f3ede3;--poster-ink:#392e24}
+.mk-editorial.mk-tone-blue{--poster-bg:#e6edf1;--poster-ink:#153343}
+.mk-root .mk-editorial picture{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.mk-root .mk-editorial picture img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .65s cubic-bezier(.2,.65,.3,1)}
+.mk-editorial:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--poster-bg) 0%,var(--poster-bg) 34%,transparent 70%)}
+.mk-root .mk-editorial .mk-poster-copy{width:57%;padding:32px;position:relative;z-index:2}
+.mk-root .mk-editorial .mk-poster-copy>span{font-family:Inter,Arial,sans-serif;font-size:9px;line-height:1.5;font-weight:650;letter-spacing:1.65px;margin-bottom:15px}
+.mk-root .mk-editorial h2{font-family:Inter,Arial,sans-serif;font-weight:650;font-size:30px;line-height:1.12;letter-spacing:-1.15px;overflow-wrap:normal;text-wrap:balance}
+.mk-root .mk-editorial p{font-family:Inter,Arial,sans-serif;font-size:12px;line-height:1.7;max-width:285px;margin-top:15px;opacity:.78}
+.mk-root .mk-editorial strong{font-family:Inter,Arial,sans-serif;display:inline-flex;justify-content:center;align-items:center;gap:14px;margin-top:24px;min-height:40px;padding:10px 15px;border:1px solid #11212d;border-radius:7px;background:#11212d;color:#fff;font-size:11px;line-height:1.4;font-weight:600;letter-spacing:.1px}
+.mk-root .mk-editorial:hover{box-shadow:0 10px 28px #11212d10}
+.mk-root .mk-editorial:hover img{transform:scale(1.025)}
+.mk-root .mk-editorial:hover strong{background:#263e4b}
+.mk-root .mk-campaign-wide .mk-editorial{min-height:360px}
+.mk-root .mk-campaign-wide .mk-editorial .mk-poster-copy{padding:42px 50px;width:55%}
+.mk-root .mk-campaign-wide .mk-editorial h2{font-size:clamp(36px,3.65vw,54px);line-height:1.07;letter-spacing:-2px}
+.mk-root .mk-campaign-wide .mk-editorial p{font-size:13px;max-width:335px;margin-top:19px}
+.mk-root .mk-campaign-wide .mk-editorial strong{min-height:43px;padding:11px 18px;font-size:12px;margin-top:24px}
+.mk-root .mk-campaign-split .mk-editorial{min-height:282px}
+.mk-root .mk-campaign-triple .mk-editorial{min-height:248px}
+.mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy{padding:24px 22px;width:63%}
+.mk-root .mk-campaign-triple .mk-editorial h2{font-size:25px;line-height:1.13;letter-spacing:-.85px}
+.mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy>span{font-size:8px;letter-spacing:1.05px;margin-bottom:12px}
+.mk-root .mk-campaign-triple .mk-editorial p{font-size:11px;margin-top:11px;max-width:180px}
+.mk-root .mk-campaign-triple .mk-editorial strong{font-size:10px;min-height:35px;padding:8px 10px;gap:8px;margin-top:18px}
+.mk-root .mk-campaign-tiles .mk-editorial{min-height:300px}
+.mk-root .mk-campaign-tiles .mk-editorial .mk-poster-copy{width:100%;align-self:flex-end;background:linear-gradient(0deg,var(--poster-bg) 75%,transparent);padding-top:65px}
+.mk-root .mk-campaign-tiles .mk-editorial h2{font-size:23px}
+.mk-carousel-controls{padding:2px 3px;gap:10px}
+.mk-carousel-controls>button{min-height:30px;border-radius:6px;font-size:11px}
+.mk-carousel-controls>button:hover{background:#e5ebee}
+.mk-carousel-controls>button:nth-last-child(-n+2){width:32px;border:1px solid #d6dfe3;background:#fff;font-size:15px}
+@media(max-width:1100px){
+ .mk-root .mk-campaign-wide .mk-editorial .mk-poster-copy{padding:35px;width:58%}
+ .mk-root .mk-campaign-split .mk-editorial .mk-poster-copy{padding:26px;width:62%}
+ .mk-root .mk-campaign-split .mk-editorial h2{font-size:26px}
+ .mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy{padding:22px 17px;width:69%}
+ .mk-root .mk-campaign-triple .mk-editorial h2{font-size:21px}
+}
+@media(max-width:800px){
+ .mk-root .mk-campaign-wide .mk-editorial{min-height:330px}
+ .mk-root .mk-campaign-wide .mk-editorial h2{font-size:36px;letter-spacing:-1.35px}
+ .mk-root .mk-campaign-split .mk-posters{grid-template-columns:1fr 1fr;gap:14px}
+ .mk-root .mk-campaign-split .mk-editorial{min-height:270px}
+ .mk-root .mk-campaign-split .mk-editorial .mk-poster-copy{width:72%;padding:24px 20px}
+ .mk-root .mk-campaign-split .mk-editorial h2{font-size:25px}
+ .mk-root .mk-campaign-triple .mk-posters{grid-template-columns:1fr;gap:14px}
+ .mk-root .mk-campaign-triple .mk-editorial{min-height:230px}
+ .mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy{width:55%;padding:27px}
+ .mk-root .mk-campaign-triple .mk-editorial h2{font-size:28px}
+ .mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy>span{font-size:9px}
+ .mk-root .mk-campaign-triple .mk-editorial strong{font-size:11px;min-height:38px;padding:9px 13px}
+}
+@media(max-width:540px){
+ .mk-root .mk-campaign .mk-poster.mk-editorial{border-radius:12px}
+ .mk-root .mk-campaign-wide .mk-editorial{min-height:345px;align-items:flex-start}
+ .mk-root .mk-campaign-wide .mk-editorial .mk-poster-copy{width:77%;padding:27px 22px;align-self:flex-start}
+ .mk-root .mk-campaign-wide .mk-editorial h2{font-size:32px;line-height:1.1;letter-spacing:-1.3px;text-wrap:initial}
+ .mk-root .mk-campaign-wide .mk-editorial p{font-size:11px;line-height:1.65;max-width:220px;margin-top:13px}
+ .mk-root .mk-campaign-wide .mk-editorial strong{font-size:11px;min-height:38px;padding:9px 13px;margin-top:18px}
+ .mk-root .mk-campaign-wide .mk-editorial .mk-poster-copy>span{font-size:8px;letter-spacing:1.2px;margin-bottom:13px}
+ .mk-root .mk-campaign-wide .mk-editorial picture img{object-position:66% center}
+ .mk-root .mk-campaign-wide .mk-editorial:after{background:linear-gradient(90deg,var(--poster-bg) 5%,var(--poster-bg) 32%,transparent 100%)}
+ .mk-root .mk-campaign-split .mk-posters{grid-template-columns:1fr}
+ .mk-root .mk-campaign-split .mk-editorial{min-height:238px}
+ .mk-root .mk-campaign-split .mk-editorial .mk-poster-copy{padding:26px 22px;width:64%}
+ .mk-root .mk-campaign-split .mk-editorial h2{font-size:27px}
+ .mk-root .mk-campaign-split .mk-editorial .mk-poster-copy>span{font-size:8px;letter-spacing:1.2px}
+ .mk-root .mk-campaign-triple .mk-editorial .mk-poster-copy{padding:26px 22px;width:66%}
+ .mk-root .mk-campaign-triple .mk-editorial h2{font-size:26px}
+ .mk-root .mk-editorial .mk-poster-copy>span{font-size:8px}
+ .mk-root .mk-editorial p{font-size:11px;max-width:185px}
+ .mk-root .mk-editorial strong{font-size:11px;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.mk-root .mk-editorial:hover img{transform:none}}

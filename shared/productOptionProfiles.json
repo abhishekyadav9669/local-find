@@ -1,0 +1,15 @@
+{
+ "grocery":[{"name":"Pack size","values":["500 g","1 kg"]}],
+ "electronics":[{"name":"Colour","values":["Black","White"]}],
+ "fashion":[{"name":"Size","values":["S","M","L","XL"]},{"name":"Colour","values":["Black","White"]}],
+ "bakery":[{"name":"Weight","values":["500 g","1 kg"]},{"name":"Egg option","values":["Eggless","With egg"]}],
+ "pharmacy":[{"name":"Pack size","values":["Single pack","Twin pack"]}],
+ "hardware":[{"name":"Size / specification","values":["Small","Large"]}],
+ "beauty":[{"name":"Shade","values":["Rose","Coral","Neutral"]}],
+ "furniture":[{"name":"Finish","values":["Natural","Walnut"]}],
+ "sports":[{"name":"Size","values":["Small","Medium","Large"]}],
+ "footwear":[{"name":"UK size","values":["6","7","8","9","10"]},{"name":"Colour","values":["Black","White"]}],
+ "jewelry":[{"name":"Size","values":["12","14","16"]}],
+ "books":[{"name":"Binding","values":["Paperback","Hardcover"]},{"name":"Language","values":["English","Hindi"]}],
+ "toys":[{"name":"Set","values":["Basic","Extended"]}]
+}

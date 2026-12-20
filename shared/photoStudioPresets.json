@@ -1,0 +1,104 @@
+[
+  {
+    "id": "catalogue",
+    "name": "Catalogue White",
+    "description": "Clean main listing photo with the whole product in frame.",
+    "usage": "Main image",
+    "prompt": "Compose a polished main listing image on seamless pure white. Center the complete product, build a clear silhouette and make it fill roughly 80% of the square without clipping. Use a large softbox, neutral white balance, gentle edge fill and a subtle contact shadow. Keep the frame free of props and graphic overlays."
+  },
+  {
+    "id": "warm-studio",
+    "name": "Studio Hero",
+    "description": "Sculptural pedestal, directional light and strong product focus.",
+    "usage": "Hero image",
+    "stage": "studio-hero",
+    "prompt": "Restage the product as the hero of a high-end campaign. Place it securely on a low sandstone pedestal against a restrained architectural studio set. Use a large directional key light, a soft fill that retains label readability, clean edge separation and layered shadows across the set. Recompose the frame so the product dominates and the set adds depth."
+  },
+  {
+    "id": "daylight",
+    "name": "Lifestyle Scene",
+    "description": "A natural setting suited to the product and its everyday use.",
+    "usage": "Gallery image",
+    "stage": "lifestyle",
+    "prompt": "Restage the visible product in a believable everyday setting appropriate to its actual category: apparel or accessories in a refined entryway, electronics on a tidy desk, homeware in a natural home setting. Use window light, a lightly defocused background and true-to-life scale. Keep the whole product sharp, unobstructed and visually distinct from the environment."
+  },
+  {
+    "id": "detail",
+    "name": "Detail Close-up",
+    "description": "Close framing for visible materials, stitching and finishes.",
+    "usage": "Gallery image",
+    "prompt": "Crop in on one real, clearly visible detail from the source, such as a seam, surface texture, hardware or finished edge. Use soft raking light to reveal its material and a restrained depth of field. Crop the product naturally where needed. If the source lacks a sharp detail, frame the clearest visible area without inventing texture, lettering or construction."
+  },
+  {
+    "id": "flat-lay",
+    "name": "Editorial Flat Lay",
+    "description": "Balanced framing, tactile surfaces and clean lines.",
+    "usage": "Gallery image",
+    "stage": "flat-lay",
+    "prompt": "Create an editorial flat lay on a neutral fabric or matte tabletop. Keep the product and all supplied pieces in a deliberate balanced arrangement with a diagonal cast shadow and clean negative space. Use a top-down composition when supported by the original view. If that would reveal unseen parts, retain the source camera angle and use the same editorial surface and framing."
+  },
+  {
+    "id": "brand",
+    "name": "Brand Campaign",
+    "description": "A colour-led set with bold shapes and polished edge light.",
+    "usage": "Campaign image",
+    "stage": "campaign",
+    "prompt": "Build a modern product campaign with sculptural shapes and tonal colour blocking in the selected colour. Use the palette on surfaces, platform and set architecture only. Frame the entire product clearly against complementary tones, and use a soft key light and clean rim light to keep the packaging and material true to the source."
+  },
+  {
+    "id": "dark-editorial",
+    "name": "Dark Editorial",
+    "description": "Dramatic edge lighting on a matte charcoal set.",
+    "usage": "Hero image",
+    "stage": "dark-editorial",
+    "prompt": "Create a premium dark editorial photo with carbon-black studio surfaces, a broad rim light and a soft key that keeps dark product details and text readable. Use controlled highlights, a grounded shadow and an elegant crop that retains the entire product."
+  },
+  {
+    "id": "glass-reflection",
+    "name": "Glass Reflection",
+    "description": "Controlled reflections on smoked glass and cool studio light.",
+    "usage": "Campaign image",
+    "stage": "glass-reflection",
+    "prompt": "Place the complete product on polished smoked glass. Add a restrained, geometrically consistent surface reflection and diffused cool studio light. Control glare so logos and text remain readable. Keep reflections confined to the set and preserve the product's true material and translucency."
+  },
+  {
+    "id": "botanical-set",
+    "name": "Botanical Set",
+    "description": "Warm stone, soft leaf shadows and natural texture.",
+    "usage": "Lifestyle image",
+    "stage": "botanical-set",
+    "prompt": "Compose a natural botanical campaign on pale stone with soft directional daylight. Use gently defocused foliage and leaf shadows as distant set elements. Leave the product completely unobstructed and leave its colour, label and material accurate."
+  },
+  {
+    "id": "pastel-pop",
+    "name": "Pastel Pop",
+    "description": "Playful pastel shapes and clean, bright lighting.",
+    "usage": "Campaign image",
+    "prompt": "Create a bright, playful studio campaign using two complementary pastel colours and simple geometric stands. Select a set palette that separates the product clearly from the background. Use diffuse lighting, a grounded contact shadow and a clean full-product composition. Leave the colours, markings and included pieces of the uploaded product unchanged."
+  },
+  {
+    "id": "packaging-focus",
+    "name": "Packaging Focus",
+    "description": "Readable packaging, crisp edges and natural materials.",
+    "usage": "Listing image",
+    "prompt": "Frame the actual package as a complete product on a neutral studio background. Keep the main visible face readable with even light and add a small soft edge highlight to show its real thickness. Use the supplied angle and keep original seals, logos and lettering exact. If the upload has no packaging, show the product itself in the same polished packshot lighting."
+  },
+  {
+    "id": "concrete-studio",
+    "name": "Concrete Studio",
+    "description": "Cool architectural shapes and an understated studio finish.",
+    "usage": "Hero image",
+    "stage": "concrete-studio",
+    "prompt": "Build a minimal, cool-toned architectural set with a low cast-concrete block, subtle texture and controlled directional light. Use clean perspective and gentle separation from the background to keep the product recognisable at small sizes. Keep the product fully visible and preserve its original colour and finish."
+  },
+  {
+    "id": "marble",
+    "legacy": true,
+    "prompt": "Stage the whole product on pale grey marble with quiet veining, soft indirect light, clean margins and a natural contact shadow."
+  },
+  {
+    "id": "dark-luxe",
+    "legacy": true,
+    "prompt": "Stage the whole product on a matte deep navy set with controlled side lighting, restrained rim light and a readable front face."
+  }
+]

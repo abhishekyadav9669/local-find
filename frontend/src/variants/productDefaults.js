@@ -1,0 +1,1 @@
+export const emptyProduct = () => ({name:'',barcode:'',price:'',description:'',imageUrl:'',brand:'',catalogCategory:'',unit:'Piece',mrp:'',saleMode:'purchase',attributes:[],gallery:[],options:[],variants:[],customizations:[]});

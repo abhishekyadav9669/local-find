@@ -1,0 +1,5 @@
+const axios=require('axios');const {point,normalizeRoute}=require('../maps/geometry');const {fail}=require('../middleware/access');
+module.exports=apiKey=>async(shop,address)=>{
+ const c=shop.location?.coordinates,origin=point(c?.[1],c?.[0]),destination=point(address.lat,address.lng);if(!origin||!destination)fail(422,'Select a valid delivery pin. The shop must also save its exact map location.');
+ try{const r=await axios.post('https://api.olamaps.io/routing/v1/directions',null,{params:{origin:`${origin.lat},${origin.lng}`,destination:`${destination.lat},${destination.lng}`,mode:'driving',overview:'full',steps:false,api_key:apiKey},headers:{Origin:'http://localhost:5173',Referer:'http://localhost:5173/'},timeout:18000});const route=normalizeRoute(r.data);return {distanceMeters:route.distanceMeters,durationSeconds:route.durationSeconds,provider:'Ola Maps',origin,destination};}catch(e){if(e.status)throw e;fail(503,'Road distance is unavailable. Retry before ordering; no estimated charge has been applied.');}
+};

@@ -1,0 +1,30 @@
+@font-face{font-family:'LF Interface';src:url('/fonts/InterVariable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --lf-font:'LF Interface',Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  --lf-ink:#11212d;
+  --lf-muted:#526473;
+  --lf-border:#cbd5dd;
+  --lf-border-soft:#e1e7ec;
+  --lf-border-strong:#8b9dab;
+  --lf-focus:#365f7a;
+  --lf-radius:12px;
+  --lf-control-radius:8px;
+  --lf-action:#253d4c;
+  --lf-action-deep:#0e202b;
+  --lf-action-border:#304a59;
+  --lf-action-soft:#e6eef3;
+  --lf-label-size:13px;
+  --lf-field-size:14px;
+  font-family:var(--lf-font);
+  font-synthesis:none;
+  font-optical-sizing:auto;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+body{margin:0;font-family:var(--lf-font);font-size:14px;line-height:1.6;color:var(--lf-ink);background:#f5f7f9}
+button,input,select,textarea{font-family:inherit;letter-spacing:normal}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--lf-focus);outline-offset:3px}
+input::placeholder,textarea::placeholder{opacity:1;color:#72818e}

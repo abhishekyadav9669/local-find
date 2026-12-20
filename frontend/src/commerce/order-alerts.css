@@ -1,0 +1,23 @@
+.lf-dashboard .co-alerts{position:relative;overflow:hidden;margin:12px 0 24px;padding:20px 22px;border:1px solid #cbd7dd;border-radius:18px;background:linear-gradient(120deg,#f8fafb,#edf3f5);box-shadow:0 8px 24px #06141b0b;color:#11212d}
+.lf-dashboard .co-alerts.is-new{border-color:#d3a967;background:linear-gradient(120deg,#fffaf0,#f5f1e9)}
+.lf-dashboard .co-alerts-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.lf-dashboard .co-alerts-heading{display:flex;align-items:center;gap:12px;min-width:0}
+.lf-dashboard .co-alerts-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#11212d;color:#fff;font-size:21px;font-weight:700}
+.lf-dashboard .is-new .co-alerts-icon{background:#98621f}
+.lf-dashboard .co-alerts-eyebrow{display:block;margin-bottom:3px;color:#637683;font-size:9px;font-weight:750;letter-spacing:.16em}
+.lf-dashboard .co-alerts-heading strong{display:block;font-size:17px;line-height:1.25;letter-spacing:-.025em}
+.lf-dashboard .co-alerts-status{flex-shrink:0;align-self:center;border:1px solid #c8dad3;border-radius:999px;padding:6px 10px;background:#eaf3ef;color:#2e654c;font-size:10px;font-weight:700}
+.lf-dashboard .is-new .co-alerts-status{border-color:#e9d2a8;background:#fff0d4;color:#8b5a1d}
+.lf-dashboard .co-alerts-description{margin:11px 0 16px;color:#526674;font-size:12px;line-height:1.5}
+.lf-dashboard .co-alerts-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.lf-dashboard .co-alerts-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:8px 13px;border-radius:9px;font-size:11px;font-weight:700;line-height:1.2;transition:background .15s,border-color .15s,transform .15s,box-shadow .15s}
+.lf-dashboard .co-alerts-button:not(:disabled):hover{transform:translateY(-1px)}
+.lf-dashboard .co-alerts-button:not(:disabled):active{transform:translateY(0)}
+.lf-dashboard .co-alerts-primary{border:1px solid #11212d;background:#11212d;color:white;box-shadow:0 4px 10px #06141b24}
+.lf-dashboard .co-alerts-primary:hover{background:#253745}
+.lf-dashboard .co-alerts-control{border:1px solid #c5d2d8;background:#fff;color:#233b49}
+.lf-dashboard .co-alerts-control:hover{border-color:#829aa6;background:#f8fbfc}
+.lf-dashboard .co-alerts-control.is-active{border-color:#8fb4a1;background:#eaf3ee;color:#24513e}
+.lf-dashboard .co-alerts-note{display:block;margin-top:14px;padding-top:12px;border-top:1px solid #d9e2e6;color:#607481;font-size:10px;line-height:1.5}
+.lf-dashboard .co-alerts.is-new .co-alerts-note{border-top-color:#e8dcc8}
+@media(max-width:600px){.lf-dashboard .co-alerts{padding:16px}.lf-dashboard .co-alerts-top{align-items:flex-start}.lf-dashboard .co-alerts-status{font-size:9px;padding:5px 8px}.lf-dashboard .co-alerts-heading strong{font-size:15px}.lf-dashboard .co-alerts-actions{display:grid;grid-template-columns:1fr 1fr}.lf-dashboard .co-alerts-primary{grid-column:1/-1}.lf-dashboard .co-alerts-button{white-space:normal}}

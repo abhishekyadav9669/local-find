@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LocalFind · Local recruiter demo</title><style>body{font:16px/1.7 system-ui;background:#eef2f4;color:#11212d;margin:0;padding:60px 24px}main{max-width:650px;margin:auto;padding:32px;background:#fff;border:1px solid #cbd6df;border-radius:16px}h1{line-height:1.2}button,a{display:inline-block;background:#11212d;color:white;padding:12px 20px;border:0;border-radius:8px;text-decoration:none;cursor:pointer;font:inherit;margin:6px}small{color:#526675}#status{padding:12px 0}</style></head><body><main><small>LOCAL DEVELOPMENT ONLY · FICTIONAL DATA</small><h1>Explore LocalFind in three minutes.</h1><p>First run the recruiter demo seed. This helper selects a fictional shopping pin near a public campus in Ahmedabad, with a 3 km search radius. It does not request GPS permission or sign you in.</p><button id="location">Use fictional demo location</button><p id="status" role="status"></p><a href="/search?q=sugar&sort=price-low">Compare sugar prices</a><a href="/login">Sign in</a><p>Demo accounts and walkthrough: <code>docs/SETUP.md</code> and <code>docs/WALKTHROUGH.md</code> in the repository.</p></main><script>
+const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+document.querySelector('#location').disabled=!local;
+if(!local)document.querySelector('#status').textContent='Demo location changes are restricted to localhost.';
+document.querySelector('#location').addEventListener('click',()=>{
+  if(!local)return;
+  localStorage.setItem('lf-market-location',JSON.stringify({label:'Fictional campus demo area',city:'Ahmedabad',lat:22.982675,lng:72.484471,radius:3,radiusInput:'3',radiusUnit:'km'}));
+  document.querySelector('#status').textContent='Demo shopping area selected. Open the sugar comparison to see listed prices and straight-line distances.';
+});
+</script></body></html>

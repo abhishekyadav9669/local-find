@@ -1,0 +1,1 @@
+export const productSearchText=product=>[product.name,product.description,product.brand,product.catalogCategory,...(product.attributes||[]).flatMap(a=>[a.label,a.value]),...(product.options||[]).flatMap(o=>[o.name,...o.values]),...(product.variants||[]).map(v=>v.sku)].filter(Boolean).join(' ').toLowerCase();
